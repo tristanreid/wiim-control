@@ -1,0 +1,15 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# Local machine config — never commit (contains LAN device IP/name, local perms)
+.claude/settings.local.json
+mise.local.toml
+.env
+.env.local
+
+# macOS
+.DS_Store
